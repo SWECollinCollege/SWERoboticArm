@@ -1,8 +1,7 @@
-#pragma once //
+#pragma once
 
 #include <BLEDevice.h>
 #include <Arduino.h>
-
 
 //Definintions
 
@@ -66,7 +65,7 @@ void setup (){
   pClient ->setClientCallbacks(new MyClientCallbacks());
   pClient->connect(pTargetDevice); // we connect to the target device
   Serial.print("Connect to "); // print out what we are connected to 
-  Serial.println(pTargetDevice->getName()); // then we can print the name as the pointer can get the name of it since we are connected to it 
+  Serial.print(pTargetDevice->getName()); // then we can print the name as the pointer can get the name of it since we are connected to it 
 
 
 

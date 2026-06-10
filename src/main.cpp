@@ -22,11 +22,11 @@ void loop() {
   int pinky   = analogRead(PINKY_PIN);
   int thumb =   analogRead(THUMB_PIN);
 
-  Serial.print(", Thumb:   "); Serial.print(thumb);
-  Serial.print(", Pointer: "); Serial.print(pointer);
-  Serial.print(", Middle:  "); Serial.print(middle);
-  Serial.print(", Ring:    "); Serial.print(ring);
-  Serial.print(", Pinky:   "); Serial.print(pinky);
+  Serial.print(", Thumb:   "), Serial.print(thumb);
+  Serial.print(", Pointer: "), Serial.print(pointer);
+  Serial.print(", Middle:  "), Serial.print(middle);
+  Serial.print(", Ring:    "), Serial.print(ring);
+  Serial.print(", Pinky:   "), Serial.print(pinky);
   Serial.println();
 
   delay(1000);//delay for 1 second
