@@ -1,3 +1,6 @@
+#pragma once
+#include <Arduino.h>
+
 // Flex Sensor Glove - ESP32 (Elegoo)
 // Pins: D26, D34, D35, D33, D27
 
@@ -19,11 +22,6 @@ void loop() {
   int pinky   = analogRead(PINKY_PIN);
   int thumb =   analogRead(THUMB_PIN);
 
- 
-  // Serial.print("max: ");
-  // Serial.print(4096);
-  // Serial.print(" min: ");
-  // Serial.print(0);
   Serial.print(", Thumb:   "); Serial.print(thumb);
   Serial.print(", Pointer: "); Serial.print(pointer);
   Serial.print(", Middle:  "); Serial.print(middle);
@@ -31,7 +29,5 @@ void loop() {
   Serial.print(", Pinky:   "); Serial.print(pinky);
   Serial.println();
 
-  delay(1000);
+  delay(1000);//delay for 1 second
 }
-
-//TODO: IMPLEMENT SERIAL READ?

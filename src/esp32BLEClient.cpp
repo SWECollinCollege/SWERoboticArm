@@ -1,7 +1,7 @@
-//includes
+#pragma once //
 
 #include <BLEDevice.h>
-
+#include <Arduino.h>
 
 
 //Definintions
@@ -21,7 +21,7 @@ class MyAdertisedDeviceCallbacks : public BLEAdvertisedDeviceCallbacks{ //BLEAdv
   void onResult(BLEAdvertisedDevice advertisedDevice){ // we have access to the advertised device data from stuff like name or manunfactoring data
 
     Serial.print("BLE Advertised Device Found: "); //when found we are just going to print information off
-    Serial.println(advertisedDevice.toString()); // we will do that by just using the tostring function
+    Serial.print(advertisedDevice.toString()); // we will do that by just using the tostring function
   //why advertised data is here is so that way when it ends so does the data 
     if(advertisedDevice.haveServiceUUID() && advertisedDevice.isAdvertisingService(serviceUUIDTarget)){ // runs a check if it has a uuid and to see if it is advertising the specific service
       Serial.println("Target Service Found"); // called everytime a deviced is identified until finds the correct one 

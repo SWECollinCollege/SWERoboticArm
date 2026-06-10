@@ -1,8 +1,11 @@
+#pragma once
+
 #include <BLEDevice.h>
 #include <BLEUtils.h>
 #include <BLEScan.h>
 #include <BLEAdvertisedDevice.h>
 #include <BLE2901.h> //this is the name descriptor 
+#include <Arduino.h>
 
 /*Defines*/
 #define DEVICE_NAME "GLOVE SENSOR"
