@@ -20,7 +20,7 @@ class MyAdertisedDeviceCallbacks : public BLEAdvertisedDeviceCallbacks{ //BLEAdv
   void onResult(BLEAdvertisedDevice advertisedDevice){ // we have access to the advertised device data from stuff like name or manunfactoring data
 
     Serial.print("BLE Advertised Device Found: "); //when found we are just going to print information off
-    Serial.print(advertisedDevice.toString()); // we will do that by just using the tostring function
+    Serial.println(advertisedDevice.toString()); // we will do that by just using the tostring function
   //why advertised data is here is so that way when it ends so does the data 
     if(advertisedDevice.haveServiceUUID() && advertisedDevice.isAdvertisingService(serviceUUIDTarget)){ // runs a check if it has a uuid and to see if it is advertising the specific service
       Serial.println("Target Service Found"); // called everytime a deviced is identified until finds the correct one 
@@ -65,7 +65,7 @@ void setup (){
   pClient ->setClientCallbacks(new MyClientCallbacks());
   pClient->connect(pTargetDevice); // we connect to the target device
   Serial.print("Connect to "); // print out what we are connected to 
-  Serial.print(pTargetDevice->getName()); // then we can print the name as the pointer can get the name of it since we are connected to it 
+  Serial.println(pTargetDevice->getName()); // then we can print the name as the pointer can get the name of it since we are connected to it 
 
 
 
